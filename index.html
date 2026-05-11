@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buku PAI Kelas 6</title>
+
+<style>
+body {font-family: Arial; margin:0; background:#f4f6f9;}
+header {background:#2c7be5; color:white; text-align:center; padding:15px;}
+.container {padding:15px;}
+.card {
+  background:white; padding:15px; margin-bottom:10px;
+  border-radius:12px; cursor:pointer;
+}
+.content {display:none; background:white; padding:15px; border-radius:12px;}
+button {
+  display:block; width:100%; margin-top:10px;
+  padding:12px; border:none; border-radius:8px;
+  background:#2c7be5; color:white;
+}
+iframe {width:100%; height:85vh; border:none;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Materi PAIBP Kelas 6</h2>
+</header>
+
+<!-- MENU -->
+<div class="container" id="menu">
+<div class="card" onclick="buka('bab1')">Bab 1: Al-Qur’an & Hadis</div>
+<div class="card" onclick="buka('bab2')">Bab 2: Allah Maha Segalanya</div>
+<div class="card" onclick="buka('bab3')">Bab 3: Saling Memaafkan</div>
+<div class="card" onclick="buka('bab4')">Bab 4: Halal & Haram</div>
+<div class="card" onclick="buka('bab5')">Bab 5: Khulafaurrasyidin</div>
+<div class="card" onclick="buka('bab6')">Bab 6: Surah Al-A'la</div>
+<div class="card" onclick="buka('bab7')">Bab 7: Takdir</div>
+<div class="card" onclick="buka('bab8')">Bab 8: Peduli Lingkungan</div>
+<div class="card" onclick="buka('bab9')">Bab 9: Puasa Sunah</div>
+<div class="card" onclick="buka('bab10')">Bab 10: Utsman & Ali</div>
+</div>
+
+<!-- VIEWER PDF -->
+<div id="viewer" style="display:none;">
+<button onclick="tutupPDF()">⬅ Tutup PDF</button>
+<iframe id="pdfFrame"></iframe>
+</div>
+
+<script>
+function buka(id){
+  document.getElementById('menu').style.display='none';
+  document.getElementById(id).style.display='block';
+}
+function kembali(){
+  document.getElementById('menu').style.display='block';
+  let c=document.getElementsByClassName('content');
+  for(let i=0;i<c.length;i++){c[i].style.display='none';}
+}
+function lihatPDF(file){
+  document.getElementById('pdfFrame').src=file;
+  document.getElementById('viewer').style.display='block';
+}
+function tutupPDF(){
+  document.getElementById('viewer').style.display='none';
+}
+function bukaLatihanBab1(){
+
+let soal = document.getElementById('soalBab1');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+</script>
+
+<!-- TEMPLATE BAB -->
+<!-- COPY SISTEM YANG SAMA UNTUK SEMUA BAB -->
+
+<!-- BAB 1 -->
+<div class="container content" id="bab1">
+<h3>Bab 1: Belajar Al-Qur’an dan Hadis</h3>
+<button onclick="lihatPDF('rangkumanbab1.pdf')">📖 Ringkasan Materi</button>
+<button onclick="lihatPDF('bab1.pdf')">📄 Baca Seluruh Materi</button>
+<a href="https://www.youtube.com/watch?v=jLoSYc-_8YY&t=6s" target="_blank"><button>🎥 Belajar YouTube</button></a>
+
+<button onclick="bukaLatihanBab1()">🧠 Buka / Tutup Latihan Soal</button>
+<div id="soalBab1" style="display:none;">
+<p>1. Ad-Duha artinya waktu....</p>
+<input type="radio" name="q1" value="10"> A. pagi<br>
+<input type="radio" name="q1" value="0"> B. siang<br>
+<input type="radio" name="q1" value="0"> C. sore<br>
+<input type="radio" name="q1" value="0"> D. malam<br><br>
+
+<p>2. Surah ad-Duha termasuk surah Makiyah karena diturunkan....</p>
+<input type="radio" name="q2" value="0"> A. setelah hijrah<br>
+<input type="radio" name="q2" value="0"> B. saat Haji Wada<br>
+<input type="radio" name="q2" value="10"> C. sebelum hijrah<br>
+<input type="radio" name="q2" value="0"> D. saat Fathu Makkah<br><br>
+
+<p>3. Jumlah ayat surah ad-Duha....</p>
+<input type="radio" name="q3" value="0"> A. 10<br>
+<input type="radio" name="q3" value="10"> B. 11<br>
+<input type="radio" name="q3" value="0"> C. 12<br>
+<input type="radio" name="q3" value="0"> D. 13<br><br>
+
+<p>4. Perhatikan pernyataan berikut!</p> 
+<p>1)Bersyukur atas nikmat Allah</p>
+<p>2)Bantahan Allah terhadap tuduhan kafir Quraisy</p>
+<p>3)Terbitnya matahari di waktu pagi</p>
+<p>4)Larangan menghardik anak yatim</p>
+<p>Kandungan surah ad-Duha ditunjukkan nomor....</p>
+<input type="radio" name="q4" value="0"> A. 1),2),3)<br>
+<input type="radio" name="q4" value="0"> B. 2),3),4)<br>
+<input type="radio" name="q4" value="0"> C. 1),3),4)<br>
+<input type="radio" name="q4" value="10"> D. 1),2),4)<br><br>
+
+<p>5. Huruf خ menghadapi ي sukun dibaca....</p>
+<input type="radio" name="q5" value="0"> A. hai<br>
+<input type="radio" name="q5" value="0"> B. hae<br>
+<input type="radio" name="q5" value="10"> C. khai<br>
+<input type="radio" name="q5" value="0"> D. khae<br><br>
+
+<p>6. Mad wajib muttasil dibaca ... harakat</p>
+<input type="radio" name="q6" value="0"> A. 5<br>
+<input type="radio" name="q6" value="10"> B. 6<br>
+<input type="radio" name="q6" value="0"> C. 7<br>
+<input type="radio" name="q6" value="0"> D. 8<br><br>
+
+<p>7. Orang yang tidak ... kepada manusia berarti tidak ... kepada Allah</p>
+<input type="radio" name="q7" value="0"> A. berdoa - bersyukur<br>
+<input type="radio" name="q7" value="0"> B. berzikir - berterima kasih<br>
+<input type="radio" name="q7" value="10"> C. berterima kasih - bersyukur<br>
+<input type="radio" name="q7" value="0"> D. beriman - berzikir<br><br>
+
+<p>8. تَهَادُوا تَحَابُّوا artinya....</p>
+<input type="radio" name="q8" value="10"> A. Saling menghadiahilah kalian niscaya saling mencintai<br>
+<input type="radio" name="q8" value="0"> B. Cinta mencintailah kalian<br>
+<input type="radio" name="q8" value="0"> C. Saling mencintai dan memberi<br>
+<input type="radio" name="q8" value="0"> D. Memberi hadiah menumbuhkan cinta<br><br>
+
+<p>9. Setelah keluarga, yang didahulukan diberi hadiah adalah....</p>
+<input type="radio" name="q9" value="0"> A. saudara<br>
+<input type="radio" name="q9" value="0"> B. sahabat<br>
+<input type="radio" name="q9" value="0"> C. rekan kerja<br>
+<input type="radio" name="q9" value="10"> D. tetangga<br><br>
+
+<p>10. Memberi hadiah karena ingin mendapat sesuatu termasuk....</p>
+<input type="radio" name="q10" value="10"> A. gratifikasi<br>
+<input type="radio" name="q10" value="0"> B. korupsi<br>
+<input type="radio" name="q10" value="0"> C. persentasi<br>
+<input type="radio" name="q10" value="0"> D. komisi<br><br>
+
+<button onclick="cekNilaiBab1()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab1()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab1"></h3>
+</div>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeo4ikW8tECbdEbwO2nMp3PAa7o82BRNHoozphOMkb61E9Czw/viewform?usp=publish-editor" target="_blank"><button>📝 Ulangan</button></a>
+<button onclick="kembali()">⬅ Kembali</button>
+</div></a>
+<hr>
+
+<!-- BAB 2 -->
+<div class="container content" id="bab2">
+<h3>Bab 2: Allah Maha Segalanya</h3>
+<button onclick="lihatPDF('rangkumanbab2.pdf')">📖 Ringkasan Materi</button>
+<button onclick="lihatPDF('bab2.pdf')">📄 Baca Seluruh Materi</button>
+<a href="https://www.youtube.com/watch?v=8LIvUFkAhrI" target="_blank"><button>🎥 Belajar YouTube</button></a>
+
+<button onclick="bukaLatihanBab2()">🧠 Buka / Tutup Latihan Soal</button>
+<div id="soalBab2" style="display:none;">
+<p>1. Al-Gaffār akar katanya berasal dari kata gafara yang bermakna ....</p>
+<input type="radio" name="b2q1" value="10"> A. menutup<br>
+<input type="radio" name="b2q1" value="0"> B. menatap<br>
+<input type="radio" name="b2q1" value="0"> C. menitip<br>
+<input type="radio" name="b2q1" value="0"> D. menata<br><br>
+
+<p>2. Al-'Afuw merupakan akar dari kata 'afwu yang artinya ....</p>
+<input type="radio" name="b2q2" value="0"> A. menghampas<br>
+<input type="radio" name="b2q2" value="10"> B. menghapus<br>
+<input type="radio" name="b2q2" value="0"> C. menyayangi<br>
+<input type="radio" name="b2q2" value="0"> D. mengawasi<br><br>
+
+<p>3. Allah tempat menggantungkan harapan makhluk menunjukkan sifat ....</p>
+<input type="radio" name="b2q3" value="0"> A. al-Sābiqū<br>
+<input type="radio" name="b2q3" value="0"> B. al-Sālihū<br>
+<input type="radio" name="b2q3" value="10"> C. al-Ṣamad<br>
+<input type="radio" name="b2q3" value="0"> D. al-Gafūru<br><br>
+
+<p>4. Al-Wāhid artinya Allah Maha ....</p>
+<input type="radio" name="b2q4" value="10"> A. Tunggal<br>
+<input type="radio" name="b2q4" value="0"> B. Sayang<br>
+<input type="radio" name="b2q4" value="0"> C. Satu<br>
+<input type="radio" name="b2q4" value="0"> D. Penentu<br><br>
+
+<p>5. Yang termasuk ciri orang meyakini keesaan Allah ....</p>
+<input type="radio" name="b2q5" value="10"> A. selalu mengucapkan Lailahailallah<br>
+<input type="radio" name="b2q5" value="0"> B. berniat taubat nasuha<br>
+<input type="radio" name="b2q5" value="0"> C. menjaga silaturahmi<br>
+<input type="radio" name="b2q5" value="0"> D. meminta penjelasan berita<br><br>
+
+<p>6. Sikap yang mengamalkan al-'Afuw adalah ....</p>
+<input type="radio" name="b2q6" value="0"> A. tidak menyimpan barang orang lain<br>
+<input type="radio" name="b2q6" value="0"> B. menghindar dari urusan orang lain<br>
+<input type="radio" name="b2q6" value="10"> C. membuang rasa dendam<br>
+<input type="radio" name="b2q6" value="0"> D. fokus belajar<br><br>
+
+<p>7. Beriman dan bergantung hanya kepada Allah menunjukkan pengamalan ....</p>
+<input type="radio" name="b2q7" value="0"> A. al-Gaffār<br>
+<input type="radio" name="b2q7" value="0"> B. al-'Afuw<br>
+<input type="radio" name="b2q7" value="10"> C. al-Ṣamad<br>
+<input type="radio" name="b2q7" value="0"> D. al-Wāhid<br><br>
+
+<p>8. Perbuatan yang termasuk tabayyun adalah ....</p>
+<input type="radio" name="b2q8" value="0"> A. menyebarkan informasi<br>
+<input type="radio" name="b2q8" value="0"> B. mengirim pesan<br>
+<input type="radio" name="b2q8" value="0"> C. meminta penjelasan pelajaran<br>
+<input type="radio" name="b2q8" value="10"> D. menelusuri kebenaran berita<br><br>
+
+<p>9. Ketika menerima informasi tentang perilaku buruk si-A, informasi itu tidak saya sebarkan kepada orang lain.</p>
+<p>Pernyataan di atas menunjukkan sikap ....</p>
+<input type="radio" name="b2q9" value="10"> A. al-Gaffār<br>
+<input type="radio" name="b2q9" value="0"> B. al-'Afuw<br>
+<input type="radio" name="b2q9" value="0"> C. al-Ṣamad<br>
+<input type="radio" name="b2q9" value="0"> D. al-Wāhid<br><br>
+
+<p>10. Informasi dari ketua kelas bahwa besok ulangan PAI. Sedangkan, informasi dari teman-teman ulangan Matematika. Dua informasi yang berbeda, membingungkan. Saya harus bertabayyun kepada ....</p>
+<input type="radio" name="b2q10" value="0"> A. ketua kelas dan teman<br>
+<input type="radio" name="b2q10" value="10"> B. guru PAI dan guru kelas<br>
+<input type="radio" name="b2q10" value="0"> C. kepala sekolah dan guru kelas<br>
+<input type="radio" name="b2q10" value="0"> D. guru PAI dan ketua kelas<br><br>
+
+<button onclick="cekNilaiBab2()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab2()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab2"></h3>
+
+</div>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfRgkT5Jn117zXoDP9pAskzdTSZWdzhVpCeqDXe0XybZ7sgRA/viewform?usp=publish-editor" target="_blank"><button>📝 Ulangan</button></a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+</div></a>
+<hr>
+
+<!-- BAB 3 -->
+<div class="container content" id="bab3">
+<h3>Bab 3: Saling Memaafkan</h3>
+<button onclick="lihatPDF('rangkumanbab3.pdf')">📖 Ringkasan Materi</button>
+<button onclick="lihatPDF('bab3.pdf')">📄 Baca Seluruh Materi</button>
+<a href="https://www.youtube.com/watch?v=wEhfMPywmMw" target="_blank"><button>🎥 Belajar YouTube</button></a>
+
+<button onclick="bukaLatihanBab3()">🧠 Buka / Tutup Latihan Soal</button>
+<div id="soalBab3" style="display:none;">
+<p>1. Berikut termasuk definisi maaf menurut KBBI adalah ....</p>
+<input type="radio" name="b3q1" value="0"> A. menghapus rasa dendam yang mengganjal di hati<br>
+<input type="radio" name="b3q1" value="10"> B. ungkapan penyesalan kepada yang dianiaya<br>
+<input type="radio" name="b3q1" value="0"> C. sikap dan perbuatan yang disukai Allah<br>
+<input type="radio" name="b3q1" value="0"> D. ucapan baik orang berakhlak<br><br>
+
+<p>2. Definisi maaf menurut Al-Qur'an adalah ....</p>
+<input type="radio" name="b3q2" value="10"> A. menghapuskan rasa dendam di hati<br>
+<input type="radio" name="b3q2" value="0"> B. meningkatkan ketakwaan<br>
+<input type="radio" name="b3q2" value="0"> C. bermuhasabah<br>
+<input type="radio" name="b3q2" value="0"> D. mengunjungi saudara<br><br>
+
+<p>3. Waktu terbaik menyatakan penyesalan adalah ....</p>
+<input type="radio" name="b3q3" value="10"> A. sesegera mungkin<br>
+<input type="radio" name="b3q3" value="0"> B. menunggu waktu terbaik<br>
+<input type="radio" name="b3q3" value="0"> C. Idulfitri<br>
+<input type="radio" name="b3q3" value="0"> D. tahun baru Islam<br><br>
+
+<p>4. Kesalahan kepada orang lain yang belum dimaafkan sampai mati ....</p>
+<input type="radio" name="b3q4" value="10"> A. akan ditebus dengan amal baik di akhirat<br>
+<input type="radio" name="b3q4" value="0"> B. dibayar dengan harga tertentu<br>
+<input type="radio" name="b3q4" value="0"> C. menunggu hakim<br>
+<input type="radio" name="b3q4" value="0"> D. perlu surat kepolisian<br><br>
+
+<p>5. Orang yang belum sempat meminta maaf akan ....</p>
+<input type="radio" name="b3q5" value="0"> A. mencari keluarganya<br>
+<input type="radio" name="b3q5" value="10"> B. menanggung dosa orang yang dianiaya<br>
+<input type="radio" name="b3q5" value="0"> C. memohon ampun<br>
+<input type="radio" name="b3q5" value="0"> D. menyalahkan setan<br><br>
+
+<p>6. Yang termasuk syarat menyatakan penyesalan adalah ....</p>
+<input type="radio" name="b3q6" value="10"> A. bersungguh-sungguh mengakui kesalahan<br>
+<input type="radio" name="b3q6" value="0"> B. berjanji tidak membalas<br>
+<input type="radio" name="b3q6" value="0"> C. meminta bantuan orang lain<br>
+<input type="radio" name="b3q6" value="0"> D. mempererat persaudaraan<br><br>
+
+<p>7. Yang menunjukkan syarat memberi maaf adalah ....</p>
+<input type="radio" name="b3q7" value="0"> A. melepaskan silaturahmi<br>
+<input type="radio" name="b3q7" value="10"> B. melepaskan hak meminta denda<br>
+<input type="radio" name="b3q7" value="0"> C. mendapat pahala<br>
+<input type="radio" name="b3q7" value="0"> D. tidak menghalangi berbuat baik<br><br>
+
+<p>8. Berani menyatakan penyesalan termasuk ciri orang ....</p>
+<input type="radio" name="b3q8" value="0"> A. pemberani<br>
+<input type="radio" name="b3q8" value="0"> B. jago bela diri<br>
+<input type="radio" name="b3q8" value="10"> C. kesatria<br>
+<input type="radio" name="b3q8" value="0"> D. percaya diri<br><br>
+
+<p>9. Hal utama yang harus dihapuskan dari hati pemberi maaf adalah ....</p>
+<input type="radio" name="b3q9" value="0"> A. ketakutan<br>
+<input type="radio" name="b3q9" value="0"> B. rasa bersalah<br>
+<input type="radio" name="b3q9" value="10"> C. dendam<br>
+<input type="radio" name="b3q9" value="0"> D. galau<br><br>
+
+<p>10. Yang tidak termasuk hikmah maaf memaafkan adalah ....</p>
+<input type="radio" name="b3q10" value="0"> A. mempererat persaudaraan<br>
+<input type="radio" name="b3q10" value="0"> B. menciptakan hidup damai<br>
+<input type="radio" name="b3q10" value="0"> C. sehat lahir dan batin<br>
+<input type="radio" name="b3q10" value="10"> D. merendahkan diri dan kehormatan<br><br>
+
+<button onclick="cekNilaiBab3()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab3()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab3"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScdp9ycbIJAVPqV8GY32k5M9Pr-bybsNSi8AlaohmfYhXG6Pw/viewform?usp=publish-editor" target="_blank"><button>📝 Ulangan</button></a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+</div></a>
+<hr>
+
+<!-- BAB 4 -->
+<div class="container content" id="bab4">
+<h3>Bab 4: Halal dan Haram</h3>
+
+<button onclick="lihatPDF('rangkumanbab4.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab4.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=9mIl5PcqXr0" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab4()">🧠 Latihan Soal</button>
+
+<div id="soalBab4" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 4</h3>
+
+<p>1. Definisi halal dinyatakan oleh nomor ....</p>
+
+<p>1. Segala sesuatu atau kegiatan yang diizinkan atau dibolehkan oleh syariat Islam untuk digunakan.</p>
+<p>2. Segala sesuatu atau kegiatan yang belum diizinkan tapi dibolehkan umat Islam.</p>
+<p>3. Segala sesuatu yang diperjualbelikan dan diizinkan syariat Islam.</p>
+<p>4. Segala sesuatu atau masalah yang diizinkan untuk diselesaikan.</p>
+
+<input type="radio" name="b4q1" value="10"> A. 1<br>
+<input type="radio" name="b4q1" value="0"> B. 2<br>
+<input type="radio" name="b4q1" value="0"> C. 3<br>
+<input type="radio" name="b4q1" value="0"> D. 4<br><br>
+
+<p>2. Segala sesuatu yang mengakibatkan pelakunya mendapat dosa, atau segala sesuatu yang menjurus kepada keburukan adalah .... haram.</p>
+
+<input type="radio" name="b4q2" value="10"> A. definisi<br>
+<input type="radio" name="b4q2" value="0"> B. arti<br>
+<input type="radio" name="b4q2" value="0"> C. istilah<br>
+<input type="radio" name="b4q2" value="0"> D. hukum<br><br>
+
+<p>3. Sumber utama hukum halal dan haram adalah ....</p>
+
+<input type="radio" name="b4q3" value="10"> A. Al-Qur'an al-Karim<br>
+<input type="radio" name="b4q3" value="0"> B. al-Hadis<br>
+<input type="radio" name="b4q3" value="0"> C. Fatwa Ulama<br>
+<input type="radio" name="b4q3" value="0"> D. Undang-Undang<br><br>
+
+<p>4. Berikut termasuk fungsi hadis dalam hukum halal dan haram ....</p>
+
+<input type="radio" name="b4q4" value="0"> A. bacaan santri<br>
+<input type="radio" name="b4q4" value="0"> B. memperkuat hukuman<br>
+<input type="radio" name="b4q4" value="10"> C. menjelaskan maksud Al-Qur'an<br>
+<input type="radio" name="b4q4" value="0"> D. ucapan, tindakan, dan persetujuan Nabi saw<br><br>
+
+<p>5. Kehalalan produk di Indonesia ditetapkan oleh ....</p>
+
+<input type="radio" name="b4q5" value="10"> A. Komisi Fatwa MUI<br>
+<input type="radio" name="b4q5" value="0"> B. DPR RI<br>
+<input type="radio" name="b4q5" value="0"> C. Menteri Agama<br>
+<input type="radio" name="b4q5" value="0"> D. Menteri Perdagangan<br><br>
+
+<p>6. Konon sebuah restoran dikabarkan membeli daging sapi yang mati tertabrak. Daging tersebut diolah dengan baik, di tempat yang bersih, alat modern, dan juru masak yang ahli. Kata guru mengaji ku daging tersebut tetap haram bagi umat Islam, karena....</p>
+
+<input type="radio" name="b4q6" value="0"> A. zat asalnya haram<br>
+<input type="radio" name="b4q6" value="0"> B. diketahui orang banyak<br>
+<input type="radio" name="b4q6" value="0"> C. tidak membaca doa<br>
+<input type="radio" name="b4q6" value="10"> D. tertabrak truk<br><br>
+
+<p>7. Seorang anak membeli kupon Rp 2000. Kupon tersebut diundi oleh penjualnya. Si anak mendapat 1 pak buku tulis seharga Rp 25.000. Guru PAI memberi tahu bahwa buku tersebut hukumnya haram, karena ....</p>
+
+<input type="radio" name="b4q7" value="10"> A. diperoleh dengan judi<br>
+<input type="radio" name="b4q7" value="0"> B. harga mahal<br>
+<input type="radio" name="b4q7" value="0"> C. kupon murah<br>
+<input type="radio" name="b4q7" value="0"> D. pengundian tidak adil<br><br>
+
+<p>8. Halal dan haram sudah ditetapkan oleh Allah Swt. sikap seorang muslim adalah harus yakin dan ....</p>
+
+<input type="radio" name="b4q8" value="10"> A. percaya bahwa Allah Maha Tahu yang baik dan buruk untuk manusia<br>
+<input type="radio" name="b4q8" value="0"> B. semangat mengamanatkan hukum halal dan haram dari Allah Swt<br>
+<input type="radio" name="b4q8" value="0"> C. tetap teguh pendirian untuk beriman kepada Allah dan Rasul-Nya<br>
+<input type="radio" name="b4q8" value="0"> D. percaya diri untuk menjaga hukum dan perundang-undangan<br><br>
+
+<p>9. Perhatikan beberapa kebiasaan berikut!</p>
+
+<p>1.	Membuang sampah sembarangan</p>
+<p>2.	Membiarkan air mengalir dari keran setelah mencuci tangan</p>
+<p>3.	Berjalan-jalan di lingkungan sekolah secara berkelompok</p>
+<p>4.	Menyapa teman dengan sebutan nama samaran</p>
+<p>5.	Menerobos lampu lalu lintas saat menyala merah</p>
+<p>Kebiasaan yang layak disebut haram dinyatakan oleh nomor ....</p>
+
+<input type="radio" name="b4q9" value="10"> A. 1, 2 dan 5<br>
+<input type="radio" name="b4q9" value="0"> B. 1, 3 dan 4<br>
+<input type="radio" name="b4q9" value="0"> C. 2, 3 dan 5<br>
+<input type="radio" name="b4q9" value="0"> D. 3, 4 dan 5<br><br>
+
+<p>10. Berikut ini yang terpenting dilakukan jika membeli produk makanan oleh seorang muslim adalah ....</p>
+
+<input type="radio" name="b4q10" value="0"> A. memperhatikan harga yang tertera pada kemasan barang<br>
+<input type="radio" name="b4q10" value="10"> B. memastikan kehalalan dengan logo halal yang resmi<br>
+<input type="radio" name="b4q10" value="0"> C. kandungan bahan dan penjelasan cara pengolahan<br>
+<input type="radio" name="b4q10" value="0"> D. merk dan bentuk kemasan yang menarik dan trendi<br><br>
+
+<button onclick="cekNilaiBab4()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab4()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab4"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSebQeirhgfIcdCVXAG5DDtrou3hMeJvMAMn76hEvLn5cUaBdw/viewform?usp=header" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<!-- BAB 5 -->
+<div class="container content" id="bab5">
+<h3>Bab 5: Khulafaurrasyidin</h3>
+
+<button onclick="lihatPDF('rangkumanbab5.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab5.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=wFrLOrCs5LY" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab5()">🧠 Latihan Soal</button>
+
+<div id="soalBab5" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 5</h3>
+
+<p>1. Nama Abu Bakar sebelum Islam adalah ....</p>
+
+<input type="radio" name="b5q1" value="0"> A. Abdullah<br>
+<input type="radio" name="b5q1" value="0"> B. Abu Qohafah<br>
+<input type="radio" name="b5q1" value="10"> C. Abdul Ka’bah<br>
+<input type="radio" name="b5q1" value="0"> D. Abu Abdullah<br><br>
+
+<p>2. Berikut ini makna dari nama Abu Bakar adalah ....</p>
+
+<input type="radio" name="b5q2" value="0"> A. orang yang masuk Islam dengan ikhlas<br>
+<input type="radio" name="b5q2" value="10"> B. bapak yang segera memeluk Islam<br>
+<input type="radio" name="b5q2" value="0"> C. bapak yang putrinya menjadi istri Nabi saw<br>
+<input type="radio" name="b5q2" value="0"> D. laki-laki dewasa yang memeluk Islam<br><br>
+
+<p>3. As-Ṣiddīq gelar yang diberikan Allah melalui Rasulullah saw. karena Abu Bakar ....</p>
+
+<input type="radio" name="b5q3" value="10"> A. orang pertama membenarkan peristiwa Isrā’ Mi’raj Nabi saw<br>
+<input type="radio" name="b5q3" value="0"> B. lebih dulu membenarkan Muhammad sebagai utusan Allah<br>
+<input type="radio" name="b5q3" value="0"> C. menyetujui rencana Rasulullah saw berhijrah ke Madinah<br>
+<input type="radio" name="b5q3" value="0"> D. rela menemani Rasulullah bersembunyi di Gua Tsur<br><br>
+
+<p>4. Ketokohan Umar di kalangan kaum Quraisy diwarisi ayahnya yang bernama Khattab dan ibunya bernama ....</p>
+
+<input type="radio" name="b5q4" value="0"> A. Siti Aminah<br>
+<input type="radio" name="b5q4" value="0"> B. Fatimah<br>
+<input type="radio" name="b5q4" value="10"> C. Hantamah<br>
+<input type="radio" name="b5q4" value="0"> D. Khadijah<br><br>
+
+<p>5. Setelah memeluk Islam, Umar mendapat gelar al-Faruq yang artinya ....</p>
+
+<input type="radio" name="b5q5" value="0"> A. yang membenarkan kerasulan Muhammad saw.<br>
+<input type="radio" name="b5q5" value="0"> B. penjamin dakwah Rasulullah secara terang-terangan<br>
+<input type="radio" name="b5q5" value="10"> C. pembeda yang hak dengan yang batil<br>
+<input type="radio" name="b5q5" value="0"> D. pemimpin orang-orang beriman<br><br>
+
+<p>6. Berikut adalah nama-nama tokoh Quraisy yang diajak memeluk Islam oleh Abu Bakar....</p>
+
+<input type="radio" name="b5q6" value="0"> A. Umar bin Khattab, Zubair bin Awwam, dan Utsman bin 'Affan<br>
+<input type="radio" name="b5q6" value="0"> B. Zubair bin Awwam, Sa'ad bin Abi Waqqash, dan Ali bin Abi Thalib<br>
+<input type="radio" name="b5q6" value="10"> C. Thalhah, Utsman bin 'Affan, dan Abdurrahman bin 'Auf<br>
+<input type="radio" name="b5q6" value="0"> D. Abu Lahab, Utsman bin 'Affan, dan Abdurrahman bin 'Auf<br><br>
+
+<p>7. Khalifah yang memerintahkan menghidupkan malam bulan Ramadan adalah ....</p>
+
+<input type="radio" name="b5q7" value="0"> A. Abu Bakar al-Ṣiddīq<br>
+<input type="radio" name="b5q7" value="10"> B. Umar bin Khattab<br>
+<input type="radio" name="b5q7" value="0"> C. Utsman bin 'Affan<br>
+<input type="radio" name="b5q7" value="0"> D. Ali bin Abi Thalib<br><br>
+
+<p>8. Perhatikan pernyataan berikut!</p>
+<p>1.	Membangkitkan kepercayaan diri Muslimin saat Rasulullah saw. wafat
+<p>2.	Membangun lembaga kepolisian dan militer untuk keamanan negara
+<p>3.	Berhasil mengumpulkan Al-Qur'an dengan menugaskan Zaid bin Tsabit
+<p>4.	Membuat peraturan pengelolaan keuangan negara
+<p>5.	Menegakkan kewajiban salat dan membayar zakat
+
+<p>Jasa kekhalifahan Abu Bakar ditunjukkan nomor ....</p>
+
+<input type="radio" name="b5q8" value="10"> A. 1, 3, dan 5<br>
+<input type="radio" name="b5q8" value="0"> B. 1, 2, dan 4<br>
+<input type="radio" name="b5q8" value="0"> C. 1, 3, dan 4<br>
+<input type="radio" name="b5q8" value="0"> D. 1, 2, dan 5<br><br>
+
+<p>9. Gagasan khalifah Umar bin Khattab yang diterapkan oleh KPK di Negara kita adalah ....</p>
+
+<input type="radio" name="b5q9" value="10"> A. laporan harta kekayaan orang yang akan dilantik menjadi pejabat negara<br>
+<input type="radio" name="b5q9" value="0"> B. melakukan tangkap tangan para koruptor di berbagai daerah<br>
+<input type="radio" name="b5q9" value="0"> C. melakukan penyelidikan dan penyidikan berbagai kasus korupsi<br>
+<input type="radio" name="b5q9" value="0"> D. membangun gedung Komisi Pemberantasan Korupsi<br><br>
+
+<p>10. Selama kekhalifahan, Umar bin Khattab berhasil membangun berbagai kota. Umar menjadi khalifah selama ... tahun.</p>
+
+<input type="radio" name="b5q10" value="10"> A. 10<br>
+<input type="radio" name="b5q10" value="0"> B. 11<br>
+<input type="radio" name="b5q10" value="0"> C. 12<br>
+<input type="radio" name="b5q10" value="0"> D. 13<br><br>
+
+<button onclick="cekNilaiBab5()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab5()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab5"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSc5zV3xLaUcuDvieiCgd0gzeXa27-d74_aaMXXymH7xbg3H7Q/viewform?usp=header" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<!-- BAB 6 -->
+<div class="container content" id="bab6">
+<h3>Bab 6: Surah Al-A'la</h3>
+
+<button onclick="lihatPDF('rangkumanbab6.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab6.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=mUkNdaG8NBM" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab6()">🧠 Latihan Soal</button>
+
+<div id="soalBab6" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 6</h3>
+
+<p>1. Nama surah al-A’la diambil dari ayat pertama surah tersebut yang artinya ....</p>
+
+<input type="radio" name="b6q1" value="0"> A. Maha Mulia<br>
+<input type="radio" name="b6q1" value="10"> B. Maha Tinggi<br>
+<input type="radio" name="b6q1" value="0"> C. Maha Agung<br>
+<input type="radio" name="b6q1" value="0"> D. Maha Sempurna<br><br>
+
+<p>2. Q.S. al-A’la merupakan salah satu surah yang sering dibacakan Rasulullah saw. ketika ....</p>
+
+<input type="radio" name="b6q2" value="0"> A. salat sunah<br>
+<input type="radio" name="b6q2" value="0"> B. salat wajib<br>
+<input type="radio" name="b6q2" value="10"> C. salat Jum’at<br>
+<input type="radio" name="b6q2" value="0"> D. salat rawatib<br><br>
+
+<p>3. Arti dari Makharijul huruf adalah ....</p>
+
+<input type="radio" name="b6q3" value="0"> A. hukum tajwid<br>
+<input type="radio" name="b6q3" value="0"> B. bentuk-bentuk huruf<br>
+<input type="radio" name="b6q3" value="10"> C. tempat keluarnya huruf<br>
+<input type="radio" name="b6q3" value="0"> D. panjang pendeknya huruf<br><br>
+
+<p>4. Perhatikan ayat berikut!</p>
+
+<p>فَجَعَلَهُ غُثَاءً ...</p>
+
+<p>Kata yang tepat untuk melengkapi ayat di atas adalah ....</p>
+
+<input type="radio" name="b6q4" value="0"> A. اَهْوٰى<br>
+<input type="radio" name="b6q4" value="0"> B. فَهَدٰى<br>
+<input type="radio" name="b6q4" value="0"> C. تَزَكّٰى<br>
+<input type="radio" name="b6q4" value="10"> D. اَحْوٰى<br><br>
+
+<p>5. Perhatikan ayat berikut!</p>
+
+<p>وَالَّذِي قَدَرَ فَحَدٰى</p>
+
+<p>Kesalahan ayat di atas terdapat pada ....</p>
+
+<input type="radio" name="b6q5" value="0"> A. وَالَّذِي<br>
+<input type="radio" name="b6q5" value="0"> B. قَدَرَ<br>
+<input type="radio" name="b6q5" value="10"> C. فَحَدٰى<br>
+<input type="radio" name="b6q5" value="0"> D. وَالَّذِي قَدَرَ<br><br>
+
+<p>6. Perhatikan ayat berikut!</p>
+
+<p>وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ</p>
+
+<p>Terjemahan dari ayat di atas yang tepat adalah ....</p>
+
+<input type="radio" name="b6q6" value="10"> A. dan kehidupan akhirat it lebih baik dan lebih kekal<br>
+<input type="radio" name="b6q6" value="0"> B. sungguhpun beruntung orang yang menyucikan diri<br>
+<input type="radio" name="b6q6" value="0"> C. selanjutnya dia di sana tidak mati dan tidak pula hidup<br>
+<input type="radio" name="b6q6" value="0"> D. sedang kamu (orang-orang kafir) memilih kehidupan dunia.<br><br>
+
+<p>7. Pesan pokok yang terkandung pada Q.S. al-A’la ayat pertama adalah ....</p>
+
+<input type="radio" name="b6q7" value="10"> A. perintah untuk bertasbih dan berzikir kepada Allah Swt.<br>
+<input type="radio" name="b6q7" value="0"> B. perintah untuk berdakwah dan saling memberikan peringatan<br>
+<input type="radio" name="b6q7" value="0"> C. larangan untuk menyekutukan Allah Swt. dengan sesuatu apapun.<br>
+<input type="radio" name="b6q7" value="0"> D. larangan kepada manusia yang terlalu mementingkan urusan dunia<br><br>
+
+<p>8. Perintah berdakwah atau memberikan peringatan sering disebut dengan istilah ....</p>
+
+<input type="radio" name="b6q8" value="0"> A. al-zikr<br>
+<input type="radio" name="b6q8" value="0"> B. talabul ilmi<br>
+<input type="radio" name="b6q8" value="0"> C. tarbiyatul islamiyah<br>
+<input type="radio" name="b6q8" value="10"> D. amar makruf nahi mungkar<br><br>
+
+<p>9.	Perhatikan beberapa pernyataan berikut!</p>
+<p>1.	Perintah untuk bertasbih dengan menyebut dan menyucikan nama Allah Swt.</p>
+<p>2.	Perintah untuk berdakwah dan memberikan peringatan kepada orang lain.</p>
+<p>3.	Berusaha belajar dengan sungguh-sungguh, agar bisa menjadi juara kelas.</p>
+<p>4.	Berupaya menghafal Al-Qur’an agar bisa ikut musabaqah hifzil qur'an</p>
+<p>5.	Rajin menabung untuk mempersiapkan kehidupan di hari tua.</p>
+<p>Pernyataan yang sesuai pesan pokok Q.S. al-A’la terdapat pada nomor ....</p>
+
+<input type="radio" name="b6q9" value="10"> A. 1 dan 2<br>
+<input type="radio" name="b6q9" value="0"> B. 2 dan 3<br>
+<input type="radio" name="b6q9" value="0"> C. 3 dan 4<br>
+<input type="radio" name="b6q9" value="0"> D. 4 dan 5<br><br>
+
+<p>10. Berikut merupakan pesan pokok yang terkandung pada Q.S. al-A’la, kecuali ....</p>
+
+<input type="radio" name="b6q10" value="0"> A. perintah untuk bertasbih dan berzikir kepada Allah Swt.<br>
+<input type="radio" name="b6q10" value="0"> B. perintah untuk berdakwah dan saling memberikan peringatan<br>
+<input type="radio" name="b6q10" value="10"> C. larangan untuk menyekutukan Allah Swt. dengan sesuatu apapun.<br>
+<input type="radio" name="b6q10" value="0"> D. larangan kepada manusia yang terlalu mementingkan urusan dunia<br><br>
+
+<button onclick="cekNilaiBab6()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab6()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab6"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSekIIfLtt7nq4rG1ChNjMvNK7ygMjTq__ma9sx9sRhs67m2Dw/viewform?usp=publish-editor" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<!-- BAB 7 -->
+<div class="container content" id="bab7">
+<h3>Bab 7: Takdir</h3>
+
+<button onclick="lihatPDF('rangkumanbab7.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab7.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=CuPwGNCBidM" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab7()">🧠 Latihan Soal</button>
+
+<div id="soalBab7" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 7</h3>
+
+<p>1. Meyakini ketetapan dan ketentuan Allah Swt. terhadap makhluk-Nya adalah definisi dari ....</p>
+
+<input type="radio" name="b7q1" value="10"> A. iman kepada Qaḍā dan Kadar<br>
+<input type="radio" name="b7q1" value="0"> B. iman kepada Allah Swt<br>
+<input type="radio" name="b7q1" value="0"> C. rukun Islam yang ke-4<br>
+<input type="radio" name="b7q1" value="0"> D. rukun Iman yang ke-5<br><br>
+
+<p>2. Pengertian qaḍā yang tepat adalah ....</p>
+
+<input type="radio" name="b7q2" value="0"> A. ketetapan Allah Swt. yang sudah terjadi.<br>
+<input type="radio" name="b7q2" value="10"> B. ketentuan Allah Swt. sejak zaman azali yang belum terjadi.<br>
+<input type="radio" name="b7q2" value="0"> C. ketetapan Allah Swt. yang pasti terjadi dan tidak bisa diubah.<br>
+<input type="radio" name="b7q2" value="0"> D. ketentuan Allah Swt. yang bergantung pada usaha manusia.<br><br>
+
+<p>3. Ketentuan Allah Swt. yang bisa diubah dengan usaha dan doa disebut ....</p>
+
+<input type="radio" name="b7q3" value="0"> A. qaḍā dan kadar<br>
+<input type="radio" name="b7q3" value="0"> B. takdir Mubram<br>
+<input type="radio" name="b7q3" value="10"> C. takdir Mu'allaq<br>
+<input type="radio" name="b7q3" value="0"> D. tawakal<br><br>
+
+<p>4. Contoh dari takdir Mubram (takdir yang tidak bisa diubah) adalah ....</p>
+
+<input type="radio" name="b7q4" value="0"> A. Kaya dan miskin<br>
+<input type="radio" name="b7q4" value="0"> B. Sukses dan gagal<br>
+<input type="radio" name="b7q4" value="0"> C. Pintar dan bodoh<br>
+<input type="radio" name="b7q4" value="10"> D. Laki-laki dan perempuan<br><br>
+
+<p>5.Perhatikan kisah berikut!</p>
+<p>Ahmad memiliki seekor hewan peliharaan yang amat disayanginya yaitu seekor kucing yang sangat lucu, akan tetapi pada suatu hari Ahmad mendapati kucingnya dalam keadaan tidak bernyawa. Ahmad sangat sedih, namun dia menyadari bahwa ini terjadi atas kehendak Allah Swt.</p>
+<p>Kisah di atas merupakan contoh dari ....</p>
+
+<input type="radio" name="b7q5" value="0"> A. qaḍā dan kadar<br>
+<input type="radio" name="b7q5" value="10"> B. takdir Mubram<br>
+<input type="radio" name="b7q5" value="0"> C. takdir Mu'allaq<br>
+<input type="radio" name="b7q5" value="0"> D. sunnatullah<br><br>
+
+<p>6. Abdullah rajin berlatih sehingga menjuarai MTQ, hal ini merupakan contoh dari ....</p>
+
+<input type="radio" name="b7q6" value="0"> A. takdir Mubram<br>
+<input type="radio" name="b7q6" value="10"> B. takdir muallaq<br>
+<input type="radio" name="b7q6" value="0"> C. qada<br>
+<input type="radio" name="b7q6" value="0"> D. kadar<br><br>
+
+<p>7. Sikap berserah diri kepada Allah Swt. setelah berusaha dan berdoa disebut ....</p>
+
+<input type="radio" name="b7q7" value="0"> A. syukur<br>
+<input type="radio" name="b7q7" value="0"> B. ikhtiar<br>
+<input type="radio" name="b7q7" value="0"> C. sabar<br>
+<input type="radio" name="b7q7" value="10"> D. tawakal<br><br>
+
+<p>8. Wujud iman kepada qaḍā dan kadar yang benar adalah ....</p>
+
+<input type="radio" name="b7q8" value="0"> A. meningkatkan keimanan kepada Allah Swt<br>
+<input type="radio" name="b7q8" value="10"> B. menerima takdir dengan senang hati dan sabar<br>
+<input type="radio" name="b7q8" value="0"> C. meningkatkan kewaspadaan terhadap musibah<br>
+<input type="radio" name="b7q8" value="0"> D. melakukan usaha dan doa dengan sungguh-sungguh<br><br>
+
+<p>9. Salah satu hikmah beriman kepada qaḍā dan kadar adalah ....</p>
+
+<input type="radio" name="b7q9" value="0"> A. menambah pengetahuan tentang kekuasaan Allah Swt<br>
+<input type="radio" name="b7q9" value="10"> B. menumbuhkan sikap berbaik sangka kepada Allah Swt.<br>
+<input type="radio" name="b7q9" value="0"> C. mendorong kita untuk banyak bersedekah kepada orang lain<br>
+<input type="radio" name="b7q9" value="0"> D. meningkatkan kedisiplinan dalam menjalankan perintah Allah Swt<br><br>
+
+<p>10. Langkah mendapatkan takdir terbaik berupa kesuksesan hidup adalah ....</p>
+
+<input type="radio" name="b7q10" value="0"> A. Bertawakkal kepada Allah Swt<br>
+<input type="radio" name="b7q10" value="10"> B. Berusaha dengan sungguh-sungguh<br>
+<input type="radio" name="b7q10" value="0"> C. Sabar dalam menghadapi cobaan dan rintangan<br>
+<input type="radio" name="b7q10" value="0"> D. Selalu bersyukur atas nikmat yang diberikan oleh Allah Swt<br><br>
+
+<button onclick="cekNilaiBab7()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab7()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab7"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScJp1mpUog676Ko5_xWgOPXy7G75W7YhZHLqIKcMpAHT39ToQ/viewform?usp=publish-editor" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<!-- BAB 8 -->
+<div class="container content" id="bab8">
+<h3>Bab 8: Peduli Lingkungan</h3>
+
+<button onclick="lihatPDF('rangkumanbab8.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab8.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=x71evZgM65o" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab8()">🧠 Latihan Soal</button>
+
+<div id="soalBab8" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 8</h3>
+
+<p>1. Alam semesta yang terbentang luas diciptakan oleh Allah Swt. disebut ....</p>
+
+<input type="radio" name="b8q1" value="0"> A. lahan<br>
+<input type="radio" name="b8q1" value="0"> B. kawasan<br>
+<input type="radio" name="b8q1" value="0"> C. hamparan<br>
+<input type="radio" name="b8q1" value="10"> D. lingkungan<br><br>
+
+<p>2. Perhatikan ayat berikut</p>
+
+<p>ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُم بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</p>
+
+<p>Kandungan ayat di atas adalah ....</p>
+
+<input type="radio" name="b8q2" value="0"> A. perintah menjaga lingkungan<br>
+<input type="radio" name="b8q2" value="0"> B. larangan merusak lingkungan<br>
+<input type="radio" name="b8q2" value="10"> C. kerusakan terjadi karena ulah manusia<br>
+<input type="radio" name="b8q2" value="0"> D. manusia merupakan makhluk yang menjaga lingkungan<br><br>
+
+<p>3. Lingkungan biotik merupakan lingkungan ....</p>
+
+<input type="radio" name="b8q3" value="0"> A. tumbuh-tumbuhan<br>
+<input type="radio" name="b8q3" value="0"> B. makhluk hama<br>
+<input type="radio" name="b8q3" value="10"> C. benda hidup<br>
+<input type="radio" name="b8q3" value="0"> D. benda mati<br><br>
+
+<p>4. Perhatikan ayat berikut!</p>
+
+<p>وَلَا تُفْسِدُوا فِي الْأَرْضِ</p>
+
+<p>Kandungan ayat di atas adalah tentang ....</p>
+
+<input type="radio" name="b8q4" value="0"> A. perintah peduli terhadap lingkungan<br>
+<input type="radio" name="b8q4" value="0"> B. perintah menjaga lingkungan<br>
+<input type="radio" name="b8q4" value="10"> C. larangan berbuat kerusakan<br>
+<input type="radio" name="b8q4" value="0"> D. larangan merusak tumbuhan<br><br>
+
+<p>5. Peduli terhadap lingkungan merupakan termasuk akhlak ....</p>
+
+<input type="radio" name="b8q5" value="10"> A. mahmudah<br>
+<input type="radio" name="b8q5" value="0"> B. mażmumah<br>
+<input type="radio" name="b8q5" value="0"> C. sayyi’ah<br>
+<input type="radio" name="b8q5" value="0"> D. tercela<br><br>
+
+<p>6. Perhatikan beberapa contoh benda berikut!</p>
+
+<p>
+1. batu<br>
+2. tumbuh-tumbuhan<br>
+3. air<br>
+4. hewan<br>
+5. tanah<br>
+6. hama
+</p>
+
+<p>Benda tersebut yang termasuk lingkungan abiotik terdapat pada nomor ....</p>
+
+<input type="radio" name="b8q6" value="0"> A. 1, 2, 3<br>
+<input type="radio" name="b8q6" value="0"> B. 4, 5, 6<br>
+<input type="radio" name="b8q6" value="10"> C. 1, 3, 5<br>
+<input type="radio" name="b8q6" value="0"> D. 2, 4, 6<br><br>
+
+<p>7. Salah satu dampak dari ketidakpedulian terhadap lingkungan adalah ....</p>
+
+<input type="radio" name="b8q7" value="0"> A. terhindar dari penyakit<br>
+<input type="radio" name="b8q7" value="10"> B. terjadinya bencana banjir<br>
+<input type="radio" name="b8q7" value="0"> C. menjadikan lingkungan asri<br>
+<input type="radio" name="b8q7" value="0"> D. menghindari pencemaran lingkungan<br><br>
+
+<p>8. Salah satu cara melestarikan lingkungan adalah ....</p>
+
+<input type="radio" name="b8q8" value="0"> A. Menebang pohon sembarangan<br>
+<input type="radio" name="b8q8" value="0"> B. Membuang sampah ke sungai<br>
+<input type="radio" name="b8q8" value="0"> C. Membakar lahan untuk pertanian<br>
+<input type="radio" name="b8q8" value="10"> D. Membuang sampah pada tempatnya<br><br>
+
+<p>9. Menjaga kelestarian udara dapat dilakukan dengan cara ....</p>
+
+<input type="radio" name="b8q9" value="0"> A. menebang pohon di sekitar lingkungan<br>
+<input type="radio" name="b8q9" value="10"> B. menanam pohon sebagai penghijauan<br>
+<input type="radio" name="b8q9" value="0"> C. mengolah sampah plastik dengan baik<br>
+<input type="radio" name="b8q9" value="0"> D. menggunakan kipas angin<br><br>
+
+<p>10. Salah satu manfaat peduli terhadap lingkungan adalah ....</p>
+
+<input type="radio" name="b8q10" value="0"> A. menambah pekerjaan manusia dimasa yang akan datang<br>
+<input type="radio" name="b8q10" value="10"> B. menunjang kesehatan dan kesejahteraan<br>
+<input type="radio" name="b8q10" value="0"> C. meningkatkan ekonomi masyarakat<br>
+<input type="radio" name="b8q10" value="0"> D. menghilangkan kesenjangan sosial<br><br>
+
+<button onclick="cekNilaiBab8()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab8()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab8"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfohBC2BrUmpW-ltOQ7HfGIm9XagvD3S5m9McJfkS-7KnS2SQ/viewform?usp=publish-editor" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<!-- BAB 9 -->
+<div class="container content" id="bab9">
+<h3>Bab 9: Puasa Sunah</h3>
+
+<button onclick="lihatPDF('rangkumanbab9.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab9.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=dLS_qvyb_oE&t=295s" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab9()">🧠 Latihan Soal</button>
+
+<div id="soalBab9" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 9</h3>
+
+<p>1. Ibadah puasa yang dianjurkan untuk dikerjakan oleh umat Islam merupakan pengertian dari puasa ....</p>
+
+<input type="radio" name="b9q1" value="0"> A. Wajib<br>
+<input type="radio" name="b9q1" value="10"> B. Sunah<br>
+<input type="radio" name="b9q1" value="0"> C. Nazar<br>
+<input type="radio" name="b9q1" value="0"> D. Qaḍā<br><br>
+
+<p>2. Alasan Nabi Muhammad saw. melaksanakan puasa pada hari senin adalah karena pada hari itu Nabi ....</p>
+
+<input type="radio" name="b9q2" value="0"> A. melaksanakan haji<br>
+<input type="radio" name="b9q2" value="0"> B. masuk surga<br>
+<input type="radio" name="b9q2" value="10"> C. dilahirkan<br>
+<input type="radio" name="b9q2" value="0"> D. menikah<br><br>
+
+<p>3. Puasa yang dilakukan sebanyak enam hari setelah bulan Ramadan disebut dengan puasa ....</p>
+
+<input type="radio" name="b9q3" value="0"> A. Zulqa'dah<br>
+<input type="radio" name="b9q3" value="0"> B. Zulhijjah<br>
+<input type="radio" name="b9q3" value="10"> C. Syawal<br>
+<input type="radio" name="b9q3" value="0"> D. Arafah<br><br>
+
+<p>4. Puasa yang dilaksanakan pada pertengahan bulan hijriyah sebanyak tiga hari pada setiap tanggal 13, 14, dan 15 disebut dengan puasa ....</p>
+
+<input type="radio" name="b9q4" value="10"> A. Ayyāmul Biḍ<br>
+<input type="radio" name="b9q4" value="0"> B. Ayyāmul siyam<br>
+<input type="radio" name="b9q4" value="0"> C. Ayyāmul nahar<br>
+<input type="radio" name="b9q4" value="0"> D. Ayyāmul niṣfi<br><br>
+
+<p>5. Berikut ini merupakan waktu-waktu yang dilarang untuk melakukan ibadah puasa, kecuali tanggal ....</p>
+
+<input type="radio" name="b9q5" value="0"> A. 10 Zulhijjah<br>
+<input type="radio" name="b9q5" value="0"> B. 11 Zulhijjah<br>
+<input type="radio" name="b9q5" value="0"> C. 1 Syawal<br>
+<input type="radio" name="b9q5" value="10"> D. 2 Syawal<br><br>
+
+<p>6. Puasa sunah yang dilaksanakan dengan tujuan untuk mengiringi puasa sunah keesokan harinya yang akan membedakan dengan puasa yang dilakukan oleh agama lain, disebut dengan puasa ....</p>
+
+<input type="radio" name="b9q6" value="10"> A. Tasu’a<br>
+<input type="radio" name="b9q6" value="0"> B. Arafah<br>
+<input type="radio" name="b9q6" value="0"> C. Asyura<br>
+<input type="radio" name="b9q6" value="0"> D. Syakban<br><br>
+
+<p>7. Niat merupakan rukun dan harus dilakukan pada awal setiap ibadah dalam agama Islam, kecuali puasa sunah. Niat puasa sunah boleh dilakukan pada siang hari, dengan ketentuan ....</p>
+
+<input type="radio" name="b9q7" value="0"> A. mampu melaksanakannya hingga sore hari<br>
+<input type="radio" name="b9q7" value="0"> B. tidak bertentangan dengan anjuran dokter<br>
+<input type="radio" name="b9q7" value="0"> C. belum makan apapun dan minum hanya sedikit<br>
+<input type="radio" name="b9q7" value="10"> D. belum melakukan hal yang membatalkan puasa sejak terbit fajar<br><br>
+
+<p>8. Berikut ini merupakan hal-hal yang dapat membatalkan puasa seseorang kecuali ....</p>
+
+<input type="radio" name="b9q8" value="0"> A. hilang akal karena gila<br>
+<input type="radio" name="b9q8" value="0"> B. makan dengan sengaja<br>
+<input type="radio" name="b9q8" value="10"> C. keluar darah<br>
+<input type="radio" name="b9q8" value="0"> D. muntah<br><br>
+
+<p>9. Hikmah dan fungsi ibadah puasa dalam kehidupan di antaranya adalah sebagai upaya ....</p>
+
+<input type="radio" name="b9q9" value="0"> A. mendekatkan diri kepada Rasulullah saw.<br>
+<input type="radio" name="b9q9" value="0"> B. mendapatkan kedudukan yang tinggi di mata manusia<br>
+<input type="radio" name="b9q9" value="0"> C. untuk dihormati oleh sesama muslim dan orang yang beriman<br>
+<input type="radio" name="b9q9" value="10"> D. mendapatkan ridho dan mendekatkan diri kepada Allah Swt<br><br>
+
+<p>10. Pernyataan yang benar tentang puasa sunah berikut ini adalah ....</p>
+
+<input type="radio" name="b9q10" value="0"> A. puasa sunah dikerjakan jika tidak mampu mengerjakan puasa wajib<br>
+<input type="radio" name="b9q10" value="10"> B. puasa Daud merupakan ibadah puasa yang dicintai oleh Allah Swt.<br>
+<input type="radio" name="b9q10" value="0"> C. puasa Syawal boleh dilaksanakan dimulai dari tanggal 1 Syawal<br>
+<input type="radio" name="b9q10" value="0"> D. puasa sunah hukum melaksanakannya adalah fardu kifayah<br><br>
+
+<button onclick="cekNilaiBab9()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab9()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab9"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdNeJhoNURisSLE6JzYUOc1SOJA62WY_qoZtSS7oPq2o63kIw/viewform?usp=publish-editor" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<!-- BAB 10 -->
+<div class="container content" id="bab10">
+<h3>Bab 10: Utsman & Ali</h3>
+
+<button onclick="lihatPDF('rangkumanbab10.pdf')">📖 Ringkasan Materi</button>
+
+<button onclick="lihatPDF('bab10.pdf')">📄 Baca Seluruh Materi</button>
+
+<a href="https://www.youtube.com/watch?v=OSGw-4-xy_w" target="_blank">
+<button>🎥 Belajar YouTube</button>
+</a>
+
+<button onclick="bukaLatihanBab10()">🧠 Latihan Soal</button>
+
+<div id="soalBab10" style="display:none; margin-top:15px;">
+
+<hr>
+
+<h3>📝 Latihan Soal Bab 10</h3>
+
+<p>1. Berikut yang tidak termasuk Khulafaurrasyidin adalah ....</p>
+
+<input type="radio" name="b10q1" value="0"> A. Abu Bakar<br>
+<input type="radio" name="b10q1" value="10"> B. Abu Sofyan<br>
+<input type="radio" name="b10q1" value="0"> C. Uśman bin Affan<br>
+<input type="radio" name="b10q1" value="0"> D. Umar bin Khattab<br><br>
+
+<p>2. Babul ilmi artinya ....</p>
+
+<input type="radio" name="b10q2" value="0"> A. pecinta ilmu<br>
+<input type="radio" name="b10q2" value="0"> B. pencari ilmu<br>
+<input type="radio" name="b10q2" value="0"> C. penjaga ilmu<br>
+<input type="radio" name="b10q2" value="10"> D. pintu ilmu<br><br>
+
+<p>3. Khalifah Uśman bin Affan terkenal dengan kelembutannya, sehingga dia dijuluki dengan ....</p>
+
+<input type="radio" name="b10q3" value="10"> A. Abu Layla<br>
+<input type="radio" name="b10q3" value="0"> B. Zunnurain<br>
+<input type="radio" name="b10q3" value="0"> C. Babul Ilmi<br>
+<input type="radio" name="b10q3" value="0"> D. Al-Ṣiddiq<br><br>
+
+<p>4. Khulafaurrasyidin yang paling berjasa dalam menarik kembali tanah dan harta milik negara, kemudian difungsikan kembali untuk kepentingan rakyat adalah ....</p>
+
+<input type="radio" name="b10q4" value="0"> A. Abu Bakar al-Ṣiddiq<br>
+<input type="radio" name="b10q4" value="0"> B. Umar bin Khattab<br>
+<input type="radio" name="b10q4" value="0"> C. Uśman bin Affan<br>
+<input type="radio" name="b10q4" value="10"> D. Ali bin Abi Ṭalib<br><br>
+
+<p>5. Keteladanan Uśman bin Affan yang membuktikan kecintaannya kepada Islam adalah ....</p>
+
+<input type="radio" name="b10q5" value="0"> A. menjadi khalifah setelah Umar bin Khattab wafat<br>
+<input type="radio" name="b10q5" value="0"> B. selalu membenarkan apa yang dikatakan Rasulullah saw.<br>
+<input type="radio" name="b10q5" value="10"> C. berhijrah dengan meninggalkan harta, usaha dan keluarganya<br>
+<input type="radio" name="b10q5" value="0"> D. sebagai pengusaha sukses sekaligus sahabat Nabi Muhammad saw.<br><br>
+
+<p>6. Salah satu alasan khalifah Uśman bin Affan mengumpulkan muṣḥaf Al-Qur'an ke dalam satu muṣḥaf standar adalah ....</p>
+
+<input type="radio" name="b10q6" value="0"> A. belum adanya kitab Al-Qur'an<br>
+<input type="radio" name="b10q6" value="0"> B. agar umat muslim bisa membaca Al-Qur'an<br>
+<input type="radio" name="b10q6" value="0"> C. banyaknya kaum muslimin yang ingin menghafal Al-Qur'an<br>
+<input type="radio" name="b10q6" value="10"> D. banyaknya penghafal Al-Qur'an yang gugur di medan perang<br><br>
+
+<p>7. Wilayah kekuasaan Islam semakin berkembang pada masa khalifah Uśman bin Affan, hal ini disebabkan oleh ....</p>
+
+<input type="radio" name="b10q7" value="0"> A. ajarannya Islam sangat berkembang<br>
+<input type="radio" name="b10q7" value="0"> B. banyaknya tentara Islam yang pemberani<br>
+<input type="radio" name="b10q7" value="0"> C. pemimpin yang sangat bertanggung jawab<br>
+<input type="radio" name="b10q7" value="10"> D. umat Islam sangat disegani oleh negara-negara lainnya<br><br>
+
+<p>8. Orang yang diperintahkan oleh khalifah Ali bin Abi Ṭalib untuk mengarang buku tentang pokok-pokok ilmu Nahwu adalah ....</p>
+
+<input type="radio" name="b10q8" value="10"> A. Abul Aswad Ad Duali<br>
+<input type="radio" name="b10q8" value="0"> B. Zait bin Tsabit<br>
+<input type="radio" name="b10q8" value="0"> C. Walid bin Uqbah<br>
+<input type="radio" name="b10q8" value="0"> D. Abdullah bin Sa'ad<br><br>
+
+<p>9. Salah satu jasa khalifah Uśman bin Affan yang dilakukan atas usulan Mu'awiyah bin Abu Sofyan, adalah ....</p>
+
+<input type="radio" name="b10q9" value="0"> A. membangun masjid Nabawi<br>
+<input type="radio" name="b10q9" value="10"> B. membentuk angkatan laut<br>
+<input type="radio" name="b10q9" value="0"> C. memperluas kawasan Islam<br>
+<input type="radio" name="b10q9" value="0"> D. mengganti gubernur<br><br>
+
+<p>10. Keputusan Ali bin Abi Ṭalib yang paling berani dalam peristiwa menjelang hijrahnya Nabi Muhammad saw. adalah ....</p>
+
+<input type="radio" name="b10q10" value="0"> A. pergi berhijrah ke Madinah sendirian<br>
+<input type="radio" name="b10q10" value="0"> B. masuk Islam pada usia anak-anak<br>
+<input type="radio" name="b10q10" value="0"> C. menikahi Fatimah, putri Rasulullah saw.<br>
+<input type="radio" name="b10q10" value="10"> D. tidur menggantikan Rasulullah saw. di tempat tidurnya<br><br>
+
+<button onclick="cekNilaiBab10()">📊 Lihat Nilai</button>
+
+<button onclick="ulangBab10()">🔄 Ulangi Soal</button>
+
+<h3 id="hasilBab10"></h3>
+
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdB3WBYHe1wR4Ll6q6XAczx2DqEX-qQljmdOPcRI6Jpn42avQ/viewform?usp=publish-editor" target="_blank">
+<button>📝 Ulangan</button>
+</a>
+
+<button onclick="kembali()">⬅ Kembali</button>
+
+</div>
+
+<script>
+
+function cekNilaiBab1(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab1").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab1(){
+
+let radio = document.querySelectorAll('#bab1 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab1").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab2(){
+
+let soal = document.getElementById('soalBab2');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab2(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b2q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab2").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab2(){
+
+let radio = document.querySelectorAll('#soalBab2 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab2").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab3(){
+
+let soal = document.getElementById('soalBab3');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab3(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b3q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab3").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab3(){
+
+let radio = document.querySelectorAll('#soalBab3 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab3").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab4(){
+
+let soal = document.getElementById('soalBab4');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab4(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b4q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab4").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab4(){
+
+let radio = document.querySelectorAll('#soalBab4 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab4").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab5(){
+
+let soal = document.getElementById('soalBab5');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab5(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b5q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab5").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab5(){
+
+let radio = document.querySelectorAll('#soalBab5 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab5").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab6(){
+
+let soal = document.getElementById('soalBab6');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab6(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b6q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab6").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab6(){
+
+let radio = document.querySelectorAll('#soalBab6 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab6").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab7(){
+
+let soal = document.getElementById('soalBab7');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab7(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b7q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab7").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab7(){
+
+let radio = document.querySelectorAll('#soalBab7 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab7").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab8(){
+
+let soal = document.getElementById('soalBab8');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab8(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b8q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab8").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab8(){
+
+let radio = document.querySelectorAll('#soalBab8 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab8").innerHTML = "";
+
+}
+
+</script>
+
+<script>
+
+function bukaLatihanBab9(){
+
+let soal = document.getElementById('soalBab9');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab9(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b9q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab9").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab9(){
+
+let radio = document.querySelectorAll('#soalBab9 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab9").innerHTML = "";
+
+}
+
+</script>
+<script>
+
+function bukaLatihanBab10(){
+
+let soal = document.getElementById('soalBab10');
+
+if(soal.style.display === 'none'){
+    soal.style.display = 'block';
+}else{
+    soal.style.display = 'none';
+}
+
+}
+
+function cekNilaiBab10(){
+
+let nilai = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban = document.querySelector('input[name="b10q'+i+'"]:checked');
+
+if(jawaban){
+nilai += parseInt(jawaban.value);
+}
+
+}
+
+document.getElementById("hasilBab10").innerHTML =
+"Nilai Anda: " + nilai + " / 100";
+
+}
+
+function ulangBab10(){
+
+let radio = document.querySelectorAll('#soalBab10 input[type="radio"]');
+
+radio.forEach((item)=>{
+item.checked = false;
+});
+
+document.getElementById("hasilBab10").innerHTML = "";
+
+}
+
+</script>
+</body>
+</html>
